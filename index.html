@@ -33,6 +33,41 @@
                   <a href="">
                     <h1 class="logo"><img src="./images/manal.png" width="120px" style="border-radius: 50%;"></h1>
                   </a>
+
+                  <!-- Language Selector -->
+                  <div class="language-selector">
+                    <button class="language-btn" id="languageBtn">
+                      <i class="fas fa-globe"></i>
+                      <span id="currentLang">FR</span>
+                      <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="language-dropdown" id="languageDropdown">
+                      <div class="language-option" data-lang="fr" data-country="France">
+                        <img src="https://flagcdn.com/24x18/fr.png" alt="Français">
+                        <span>Français</span>
+                      </div>
+                      <div class="language-option" data-lang="en" data-country="United States">
+                        <img src="https://flagcdn.com/24x18/us.png" alt="English">
+                        <span>English</span>
+                      </div>
+                      <div class="language-option" data-lang="es" data-country="Spain">
+                        <img src="https://flagcdn.com/24x18/es.png" alt="Español">
+                        <span>Español</span>
+                      </div>
+                      <div class="language-option" data-lang="de" data-country="Germany">
+                        <img src="https://flagcdn.com/24x18/de.png" alt="Deutsch">
+                        <span>Deutsch</span>
+                      </div>
+                      <div class="language-option" data-lang="it" data-country="Italy">
+                        <img src="https://flagcdn.com/24x18/it.png" alt="Italiano">
+                        <span>Italiano</span>
+                      </div>
+                      <div class="language-option" data-lang="ar" data-country="Morocco">
+                        <img src="https://flagcdn.com/24x18/ma.png" alt="العربية">
+                        <span>العربية</span>
+                      </div>
+                    </div>
+                  </div>
             
                   <nav class="navbar" data-navbar>
             
@@ -47,25 +82,25 @@
                     <ul class="navbar-list">
             
                       <li class="navbar-item">
-                        <a href="#home" class="navbar-link" data-navbar-link>Accueil</a>
+                        <a href="#home" class="navbar-link" data-navbar-link data-translate="nav.home">Accueil</a>
                       </li>
             
                       <li class="navbar-item">
-                        <a href="#about" class="navbar-link" data-navbar-link>À propos</a>
+                        <a href="#about" class="navbar-link" data-navbar-link data-translate="nav.about">À propos</a>
                       </li>
                       <li class="navbar-item">
-                        <a href="#images" class="navbar-link" data-navbar-link>Images</a>
-                      </li>
-            
-                      <li class="navbar-item">
-                        <a href="#services" class="navbar-link" data-navbar-link>Services</a>
+                        <a href="#images" class="navbar-link" data-navbar-link data-translate="nav.images">Images</a>
                       </li>
             
                       <li class="navbar-item">
-                        <a href="#footer" class="navbar-link" data-navbar-link>Contactez-nous</a>
+                        <a href="#services" class="navbar-link" data-navbar-link data-translate="nav.services">Services</a>
+                      </li>
+            
+                      <li class="navbar-item">
+                        <a href="#footer" class="navbar-link" data-navbar-link data-translate="nav.contact">Contactez-nous</a>
                       </li> 
                        <li class="navbar-item">
-                    <a href="./login/login.html"  class="navbar-link" data-navbar-link>Se connecter
+                    <a href="./login/login.html"  class="navbar-link" data-navbar-link data-translate="nav.login">Se connecter
                     </a>
                   </li>
             
@@ -362,6 +397,10 @@
 
         </div>
         <script src="./js/script.js"></script>
+        <!-- Language Management Scripts -->
+        <script src="./js/translations.js"></script>
+        <script src="./js/language-manager.js"></script>
+        
         <script src="script.js"></script>
 
         <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
